@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <style>
+        body{
+            background-image: url("./nature.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+            margin: 0;
+            font-family: Lucida;
+        }
+
+        .parent{
+            width: 350px;
+            margin: 5% auto;
+            padding: 25px;
+            border-radius: 10px;
+            backdrop-filter: blur(20px);
+            background-color: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.3);
+            color: purple;
+            text-align: center;
+        }
+
+        h1{
+            margin-bottom: 20px;
+        }
+
+        .form-group{
+            margin-bottom: 18px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        select,
+        input[type="date"],
+        input[type="file"]{
+            width: 100%;
+            padding: 12px;
+            border-radius: 25px;
+            border: 1px solid white;
+            background: transparent;
+            color: purple;
+            outline: none;
+            box-sizing: border-box;
+        }
+
+        option{
+            color: purple;
+        }
+
+        ::placeholder{
+            color: purple;
+        }
+
+        .gender,
+        .education{
+            text-align: left;
+            margin-bottom: 18px;
+        }
+
+        .gender label,
+        .education label{
+            margin-right: 12px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 25px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: transparent;
+            border: 1px solid purple;
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form class="parent" action="./Login.html">
+        <h1>Register</h1>
+
+        <div class="form-group">
+            <input type="text" placeholder="Enter name" required>
+        </div>
+
+        <div class="form-group">
+            <input type="email" placeholder="Enter email" required>
+        </div>
+
+        <div class="form-group">
+            <input type="password" placeholder="Enter password" required>
+        </div>
+
+        <div class="form-group">
+            <input type="password" placeholder="Confirm password" required>
+        </div>
+
+        <div class="gender">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+        </div>
+
+        <div class="form-group">
+            <select required>
+                <option value="">Select your city</option>
+                <option>Vijayawada</option>
+                <option>Hyderabad</option>
+                <option>Chennai</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <input type="date">
+        </div>
+
+        <div class="education">
+            <label><input type="checkbox"> 10th</label>
+            <label><input type="checkbox"> Inter</label>
+            <label><input type="checkbox"> Diploma</label>
+            <label><input type="checkbox"> B.Tech</label>
+        </div>
+
+        <div class="form-group">
+            <input type="file">
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+
+</body>
+</html>
